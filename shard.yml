@@ -1,0 +1,10 @@
+name: ara3710
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clocks & Hours Cycle Planner — plans cycles over clock days from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3710, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3710:
+    main: src/main.cr
