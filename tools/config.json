@@ -1,0 +1,33 @@
+{
+ "n": 3710,
+ "name": "Clocks & Hours Cycle Planner",
+ "function": "plans cycles over clock days from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#facc15",
+ "layout": "bench",
+ "port": 37100,
+ "defaults": [
+  30.0,
+  1.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  30.0,
+  33.0,
+  48.0,
+  4.71
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"62\" r=\"44\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><path d=\"M60 62 V34 M60 62 L82 74\" stroke=\"#facc15\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M60 8 V18 M42 14 L48 22 M78 14 L72 22\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
